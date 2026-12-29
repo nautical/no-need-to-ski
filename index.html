@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>No Need To Ski — Support &amp; Info</title>
+  <meta name="description" content="Official support and privacy information for No Need To Ski, an arcade downhill snowball game for iOS and iPadOS.">
+  <style>
+    :root {
+      --bg: #eef7fb;
+      --card: #fffbe9;
+      --border: #97513e;
+      --ink: #5b3124;
+      --ink-soft: #875946;
+      --accent: #0d86aa;
+      --accent-dark: #096885;
+      --pill-bg: #fff0cd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #dff2fa 0%, var(--bg) 100%);
+      color: var(--ink);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 32px 16px 56px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 3px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 8px 0 rgba(151, 81, 62, 0.18);
+      padding: 32px 28px;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--pill-bg);
+      border: 2px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      line-height: 1.15;
+    }
+    .subtitle {
+      margin: 0 0 22px;
+      color: var(--ink-soft);
+      font-size: 1.08rem;
+      font-weight: 600;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.18rem;
+    }
+    p {
+      margin: 0 0 16px;
+    }
+    ul {
+      margin: 0 0 18px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 22px 0 8px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      border: 2px solid var(--border);
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.1s ease;
+    }
+    .btn:active {
+      transform: translateY(1px);
+    }
+    .btn-primary {
+      background: #7fccef;
+      color: var(--ink);
+      box-shadow: 0 3px 0 var(--border);
+    }
+    .btn-secondary {
+      background: var(--pill-bg);
+      color: var(--ink);
+      box-shadow: 0 3px 0 var(--border);
+    }
+    a {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    a:hover {
+      color: var(--accent-dark);
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 2px dashed rgba(151, 81, 62, 0.3);
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    @media (max-width: 520px) {
+      .card { padding: 24px 20px; }
+      h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <span class="eyebrow">iOS &amp; iPadOS · Arcade</span>
+      <h1>No Need To Ski</h1>
+      <p class="subtitle">Snowball Rampage on the Slopes</p>
+
+      <p>Everyone else came here to ski. You’re the snowball. Steer downhill through an alpine ski resort, scoop up skiers and pines to grow huge, dodge ski patrol helicopter bombs, and share your best Injury Report.</p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/nautical/no-need-to-ski/issues/new" rel="noopener noreferrer">Get Support / Report an Issue</a>
+        <a class="btn btn-secondary" href="./privacy">Privacy Policy</a>
+      </div>
+
+      <h2>Support &amp; FAQ</h2>
+      <ul>
+        <li><strong>Controls:</strong> Drag left or right to steer (or enable tilt steering in Settings). Swipe up to boost, swipe down to hop, and swipe down again in midair to slam.</li>
+        <li><strong>Game Center Leaderboards:</strong> Sign into Apple Game Center in iOS Settings to submit high scores to the global leaderboard. You can play offline without signing in.</li>
+        <li><strong>Saving Injury Reports:</strong> Saving an Injury Report card uses write-only Photos permission. If saving fails, check <em>Settings → Privacy &amp; Security → Photos → No Need To Ski</em>.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>Need help, found a bug, or have a privacy question? Open a ticket on our <a href="https://github.com/nautical/no-need-to-ski/issues" rel="noopener noreferrer">Support Tracker</a> and we will respond promptly.</p>
+
+      <footer>
+        <span>© 2026 Piyush Gururani</span>
+        <a href="./privacy">Privacy Policy</a>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
