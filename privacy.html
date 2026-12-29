@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>No Need To Ski — Privacy Policy</title>
   <meta name="description" content="Privacy Policy for No Need To Ski on iOS and iPadOS.">
+  <link rel="icon" type="image/png" href="https://nautical.github.io/no-need-to-ski/assets/favicon.png">
+  <link rel="apple-touch-icon" href="https://nautical.github.io/no-need-to-ski/assets/favicon.png">
+  <meta property="og:title" content="No Need To Ski — Privacy Policy">
+  <meta property="og:description" content="Privacy Policy for No Need To Ski on iOS and iPadOS.">
+  <meta property="og:image" content="https://nautical.github.io/no-need-to-ski/assets/demo.jpg">
   <style>
     :root {
       --bg: #eef7fb;
@@ -27,37 +32,66 @@
       padding: 32px 16px 56px;
     }
     .container {
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
     }
     .card {
       background: var(--card);
       border: 3px solid var(--border);
-      border-radius: 20px;
+      border-radius: 22px;
       box-shadow: 0 8px 0 rgba(151, 81, 62, 0.18);
       padding: 32px 28px;
+    }
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+    .app-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 18px;
+      border: 2.5px solid var(--border);
+      box-shadow: 0 4px 0 rgba(151, 81, 62, 0.22);
+      flex-shrink: 0;
+      display: block;
+      background: #dff2fa;
     }
     .eyebrow {
       display: inline-block;
       background: var(--pill-bg);
       border: 2px solid var(--border);
       border-radius: 999px;
-      padding: 4px 14px;
-      font-size: 0.85rem;
+      padding: 3px 12px;
+      font-size: 0.8rem;
       font-weight: 700;
       letter-spacing: 0.02em;
-      margin-bottom: 14px;
+      margin-bottom: 6px;
     }
     h1 {
-      margin: 0 0 6px;
-      font-size: 1.9rem;
+      margin: 0 0 2px;
+      font-size: 1.8rem;
       line-height: 1.2;
     }
     .effective-date {
-      margin: 0 0 24px;
+      margin: 0;
       color: var(--ink-soft);
       font-size: 0.95rem;
       font-weight: 600;
+    }
+    .demo-frame {
+      margin: 0 0 24px;
+      border: 2.5px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 5px 0 rgba(151, 81, 62, 0.16);
+      background: #1e2a47;
+    }
+    .demo-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
     }
     h2 {
       margin: 24px 0 8px;
@@ -85,17 +119,28 @@
       font-size: 0.95rem;
     }
     @media (max-width: 520px) {
-      .card { padding: 24px 20px; }
-      h1 { font-size: 1.6rem; }
+      .card { padding: 24px 18px; }
+      .app-header { gap: 14px; }
+      .app-icon { width: 68px; height: 68px; border-radius: 15px; }
+      h1 { font-size: 1.45rem; }
     }
   </style>
 </head>
 <body>
   <main class="container">
     <article class="card">
-      <span class="eyebrow">No Need To Ski · iOS &amp; iPadOS</span>
-      <h1>No Need to Ski — Privacy Policy</h1>
-      <p class="effective-date">Effective December 29, 2026</p>
+      <header class="app-header">
+        <img class="app-icon" src="https://nautical.github.io/no-need-to-ski/assets/app-icon.png" width="80" height="80" alt="No Need To Ski app icon featuring a waving Yeti">
+        <div>
+          <span class="eyebrow">No Need To Ski · iOS &amp; iPadOS</span>
+          <h1>No Need to Ski — Privacy Policy</h1>
+          <p class="effective-date">Effective December 29, 2026</p>
+        </div>
+      </header>
+
+      <figure class="demo-frame">
+        <img src="https://nautical.github.io/no-need-to-ski/assets/demo.jpg" width="1320" height="574" alt="No Need To Ski gameplay showcase">
+      </figure>
 
       <p>You can play without signing in. No Need to Ski does not track you across apps or websites or use third-party advertising or analytics services.</p>
 
